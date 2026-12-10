@@ -1,0 +1,5 @@
+{
+  "name": "aurora-theme",
+  "owner": { "name": "jebworks48" },
+  "plugins": [{ "name": "aurora", "source": "./" }]
+}
